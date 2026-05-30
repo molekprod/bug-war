@@ -1,0 +1,6 @@
+{
+  "name": "Bug-War",
+  "description": "A 2D realtime tactical swarm and queen defense game with boids flocking and roguelike evolutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
